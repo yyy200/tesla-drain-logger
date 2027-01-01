@@ -1,0 +1,51 @@
+# Local configuration, OAuth caches and key material
+.env
+.env.*
+*.env
+*.env.*
+!/.env.example
+.envrc
+*cache*.json*
+*token*.json*
+*credentials*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private project notes
+/AGENTS.md
+/CLAUDE.md
+/PROMPT.md
+/docs/PLAN.md
+
+# Vehicle captures, database exports and logs
+/data/
+/exports/
+/backups/
+/logs/
+*.json
+*.jsonl
+*.ndjson
+*.csv
+*.tsv
+*.log*
+*.dump
+*.sql
+!/sql/001_schema.sql
+!/sql/002_views.sql
+!/sql/003_nexus_role.sql
+!/sql/004_heartbeat.sql
+*.sqlite*
+*.db
+*.gz
+*.zip
+/tests/fixtures/*
+!/tests/fixtures/modes.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
