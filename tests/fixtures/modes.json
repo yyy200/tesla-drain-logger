@@ -1,0 +1,6 @@
+{
+  "driving": {"drive_state":{"shift_state":"D","speed":15},"vehicle_state":{"odometer":100}},
+  "parked": {"drive_state":{"shift_state":"P","speed":0},"charge_state":{"timestamp":1704067200000,"battery_level":75,"battery_range":188.5},"vehicle_state":{"locked":true}},
+  "charging": {"charge_state":{"charging_state":"Starting","charger_power":2}},
+  "complete": {"charge_state":{"charging_state":"Complete"},"climate_state":null}
+}
